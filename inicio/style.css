@@ -1,0 +1,487 @@
+* {
+    color: rgb(0, 0, 0);
+}
+
+
+li {
+    display: inline-block;
+    margin: 25px;
+    vertical-align: middle;
+}
+a{
+    text-decoration: none;
+}
+
+
+ul{
+    text-align: center;
+    padding: 0;
+    position: sticky;
+    top: 0;
+    z-index: 99;
+    background-color: white;
+}
+
+
+img {
+    width: 66.81%;
+   
+}
+
+
+.esc {
+    position:absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+}
+.esc h1 {
+    letter-spacing: 10.8px;
+    color: white;
+    font-size: 72px;
+    font-family: "Playfair", serif;
+    font-weight: 500;
+    line-height: 1px;
+}
+
+
+#section1 {
+    background-image: url(https://preview.colorlib.com/theme/rooftop/img/header-bg.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 90vh;
+    position: relative;
+    margin-left: -13px;
+    margin-top: -100px;
+}
+
+
+.esc p {
+    color:white ;
+    font-size: 18px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 500;
+    text-align: center;
+   
+}
+
+
+.esquerda h1 {  
+    margin-top: 10px;
+    margin-left: 350px;
+    font-size: 50px;
+    font-family: "Playfair", serif;
+    line-height: 60px;
+    letter-spacing: 7px;
+    width: 70%;
+    font-weight: 100;
+   
+}
+
+
+.esquerda h3 {
+    margin-left: 350px ;
+    font-family: "Playfair", serif;
+    width: 30%;
+    color: #615c58;
+}
+
+
+
+
+.botao h3 {
+
+
+    background-color: #ad9966;
+    margin-top: 100px;
+    margin-left: 350px ;
+    font-family: "Playfair", serif;
+    width: 170px;
+    color: white;
+    text-align: center;
+
+
+}
+
+
+.direita {
+
+
+    background-color: #FAF5F0;
+    position: absolute;
+    width: 635px;
+    left:60%;
+    text-align: center;
+    margin-top: -54px;
+    margin-left: -270px;
+font-family: "Playfair", serif;
+font-size: 21px;
+height: 1200px;
+padding: 0;
+
+
+}
+
+
+.esquerda {
+   
+    position: absolute;
+    width: 800px;
+    margin-top: 250px;
+   
+}
+
+
+#um {
+
+
+    width: 850px;
+    margin-top: 1050px;
+    margin-left: 350px;
+    position: relative;
+    overflow: hidden;
+    
+
+
+}
+
+#um:hover{
+filter: brightness(0.3);
+transition: 1s;
+transform: scale(1.1);
+
+}
+
+#dois {
+
+
+    position: relative;
+width: 700px;
+margin-top: -450px;
+margin-left: 950px;
+
+
+}
+
+#dois:hover{
+filter: brightness(0.3);
+transition: 1s;
+transform: scale(1.1);
+}
+
+#tres {
+    position: relative;
+    width: 700px;
+    margin-left: 450px;
+    margin-top: -100px;
+}
+
+#tres:hover{
+filter: brightness(0.3);
+transition: 1s;
+transform: scale(1.1);
+}
+
+#quatro{
+    position: relative;
+    width: 900px;
+    margin-left: 950px;
+    margin-top: -450px;
+}
+
+#quatro:hover{
+filter: brightness(0.3);
+transition: 1s;
+transform: scale(1.1);
+}
+
+#mais {
+    width: 50px;
+    position: absolute;
+    top: 47%;
+    left: 34%;
+    transform: translate(-50% , -50%);
+    background-color: black;
+   
+}
+
+
+.questionario {
+    background-color: #FAF5F0;
+    margin-top: 100px;
+    width: 700px;
+    height: 900px;
+    margin-left: 350px;
+}
+ 
+.textbox input{
+    width: 500px;
+    height: 30px;
+    border: 0;
+    margin-left: 95px;
+    margin-top: 150px;
+}
+
+
+.date input{
+    width: 220px;
+    height: 30px;
+    border: 0;
+    margin-left: 95px;
+    margin-top: 15px;
+}
+
+
+.event input {
+    width: 220px;
+    height: 30px;
+    border: 0;
+    margin-left: 375px;
+    margin-top: -32px;
+    position: absolute;
+}
+
+
+.number input {
+    width: 220px;
+    height: 30px;
+    border: 0;
+    margin-left: 95px;
+    margin-top: 15px;
+
+
+}
+
+
+.budget input {
+    width: 220px;
+    height: 30px;
+    border: 0;
+    margin-left: 375px;
+    margin-top: -32px;
+    position: absolute;
+}
+
+
+.contact input{
+    width: 500px;
+    height: 30px;
+    border: 0;
+    margin-left: 95px;
+    margin-top: 25px;
+}
+
+
+.email input {
+    width: 500px;
+    height: 30px;
+    border: 0;
+    margin-left: 95px;
+    margin-top: 25px;
+}
+
+
+.phone input {
+    width: 500px;
+    height: 30px;
+    border: 0;
+    margin-left: 95px;
+    margin-top: 25px;
+}
+
+
+.post input {
+    width: 500px;
+    height: 30px;
+    border: 0;
+    margin-left: 95px;
+    margin-top: 25px;
+    field-sizing: content;
+    min-width: 50px;
+    max-width: 350px;
+    padding: 8px;
+}
+
+
+.botao input{
+    width: 180px;
+    height: 50px;
+    border: 0;
+    margin-left: 450px;
+    margin-top: 25px;
+}
+
+
+
+
+.booka {
+    margin-top: -850px;
+    margin-left: 1100px;
+padding: 40px;
+display: flex;
+width: 500px;
+height: 1500px;
+}
+
+
+.booka h1 {
+    color: black;
+    font-size: 60px;
+    font-family: "Playfair", serif;
+    letter-spacing: 5px;
+    font-weight: 100;
+}
+.booka h4 {
+    color: #777777;
+    font-size: 20px;
+    margin-top: 450px;
+    margin-left: -350px;
+    word-spacing: 5px;
+}
+
+.cozinheiro {
+width: 790px;
+margin-left: 51%;
+margin-top:-750px;
+
+}
+
+.ladocozinheiro {
+    margin-top: -600px ;
+    margin-left: 350px;
+}
+
+.ladocozinheiro h1 {
+    font-size: 60px;
+    font-family: "Playfair", serif;
+letter-spacing: 5px;
+font-weight: 100;
+}
+.ladocozinheiro h4 {
+    font-size: 20px;
+    color: #777777;
+}
+.assinatura img {
+    width: 200px;
+    margin-top: 70px;
+    margin-left: 350px;
+}
+
+.mudalado img{
+    width: 1150px;
+    margin-top: 100px;
+    margin-left: 350px;
+}
+
+.algodeuerrado {
+    margin-top: 50px;
+    margin-left: 350px;
+    width: 550px;
+    height: 650px;
+    background-color: #e9e9e9;
+}
+.algodeuerrado img {
+    width: 60px;
+    position: absolute;
+    margin-left: 255px;
+    margin-top: 250px;
+}
+
+.escritaalgodeu h2 {
+    margin-top: -320px;
+    margin-left: 520px;
+color: #3C4043;
+}
+.escritaalgodeu p {
+    margin-left: -640px;
+color: #3C4043;
+font-size: 13px;
+text-align: center;
+}
+.doladoalgodeuerrado {
+    margin-top: -400px;
+    margin-left: 1000px;
+}
+.doladoalgodeuerrado h1 {
+    font-size: 60px;
+    font-weight: 100;
+    font-family: "Playfair", serif;
+    letter-spacing: 5px;
+}
+.doladoalgodeuerrado p {
+    margin-top: -40px;
+    color: #777777;
+    font-size: 17px;
+    line-height: 35px;
+}
+.rodape {
+    background-color: #09041E;
+    width: 100%;
+    height: 500px;
+    margin-top: 200px;
+    margin-left: -11px;
+    position: absolute;
+}
+.rodape ul {
+    margin-top: 100px;
+    background-color: #09041E;
+    word-spacing: 10px;
+    margin-left: -250px;
+}
+.rodape li {
+    color: white;
+    font-size: 22px;
+ font-family: "Playfair", serif;
+ margin-top: 10px;
+    
+}
+.topproducts a{
+    color: #777777;
+    margin-left: 380px;
+    font-family: Arial, Helvetica, sans-serif;
+    position: absolute;
+}
+
+.quicklinks a{
+    color: #777777;
+    margin-left: 600px;
+    margin-top: -130px;
+    font-family: Arial, Helvetica, sans-serif;
+    position: absolute;
+}
+.features a{
+    color: #777777;
+    margin-left: 800px;
+    margin-top: -260px;
+    font-family: Arial, Helvetica, sans-serif;
+    position: absolute;
+}
+.resources a{
+    color: #777777;
+    margin-left: 970px;
+    margin-top: -390px;
+    font-family: Arial, Helvetica, sans-serif;
+    position: absolute;
+}
+.resources {
+    width: 0%;
+}
+.features {
+    width: 0%;
+}
+.rodape p {
+    margin-top: -310px;
+    color: #777777;
+    margin-left: 380px;
+}
+.material-symbols-outlined {
+    color: rgb(199, 111, 52);
+}
+.rodape p a {
+    color: rgb(199, 111, 52);
+}
+.newsletter p {
+    color: #777777; 
+    margin-top: -240px;
+    margin-left: 1145px;
+}
